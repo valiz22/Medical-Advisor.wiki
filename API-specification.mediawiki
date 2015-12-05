@@ -62,7 +62,7 @@
              `],`
              `"status" : "OK"`
             `}`
-      `204:`
+      `404:`
         `body:`
           `application/json:`
             `example:`
