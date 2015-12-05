@@ -1,3 +1,18 @@
+Medical Advisor (MeAd) application contains the following components (modules):
+- The authentication system. The application will allow access both to users who have an account specifically for its use (or who will create an account) and to those who do not want to create a new account (specific for this application). They can authenticate using their personal account of Facebook, Twitter, or Google (using OpenID/OAuth).
+
+- The recommendation/suggestion system (using data mining). The application is designed to be used by people from all around the world. Because of that, there is a possibility that users in the same area to share same interested regarding some disease/health problems. In this case, is a possibilty that they will show interest in other diseases/health problems that other searched. After a user completed his first search and receive the required information, he will also receive some recommendations made by the application, based on what other users have searched for, that at one point looked for the same disease/health problem. The operating principle is the following: if user A is interested in subject x and user B, at some point, is interested in subject x, then there is a possibility that other subjects (or at least some subjects) of which user B was interested, to be of interest for user A.
+
+- Localisation system. In order to offer more accurate information about diseases and health problems, the application needs to find the exact user location. It needs to know his geographic position, if he is located in an industrial area or on the contrary, in a mountain area. For this purpose the application will use some API-s like https://developers.google.com/maps/documentation/javascript/examples/map-geolocation, http://api.geonames.org.
+
+- Diseases and health problems system. Each area is prone to certain diseases or health problems, their risk increase based on area and geographical environment. Based on this, the application must display diseases and health problems that are specific on the area that the user choose. Also if the user show interest in a specific disease, the application should provide information about this (even if the disease have low chances to exist in the area where the user is located).
+
+- The offering treatment and prevention system. Depending on the diseases/health problems on which the user show interest, the application offers a series of treatments and prevention methods for this.
+
+- Notification system. It is used to launch notifications (to users via email), when new treatments for diseases/health problems, on which the user show interest, are available. Also the user will be informed in case of a growing epidemic.
+
+- Database. The database consists of two tables. The first one, called users, is ment to store user information and is made of id (primary key), username, password and email adress. The second one store information about treatments (id- a foreign key which is related to primary key from users table, treatment_name and treatment_date). In this way, when a new treatment is found for a disease the user shown interest in, he will receive an email with that.
+
 In order to benefit from all functionalities of the application, it is recommended that users authenticate. This can be achieved either through an account created specifically for this application, either through a personal Facebook, Twitter or Google account.
 
  After a new account was created, or after authentication, the application will know the user location (using geolocation API).
