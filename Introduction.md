@@ -1,5 +1,0 @@
-Welcome to the Medical-Advisor wiki!
-
-Taking in consideration the fact that we are living in chaotic times ("age of speed"), the body and health of high-school students (and not only, but humans in general) are suffering.
-
-Medical Advisor tries to help high-scool students to understand the most frequent allergies, diseases, disorders and other health problems and to suggest how to avoid them, treatment and possible solutions for those. 	This application tries to help all high-school students around the world, not only particular ones, by offering personalized recommendations. And because of that, it has to take in cosideration different aspects that can cause different diseases, such as: the geographical position (country, continent), the specific climate, presence of a industrial area, etc.
